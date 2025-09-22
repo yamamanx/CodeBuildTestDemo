@@ -1,0 +1,2 @@
+# CodeBuildTestDemo
+AWS CodeBuildでテストレポート作成デモ用のコードとbuildspecです
