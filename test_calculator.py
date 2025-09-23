@@ -15,6 +15,7 @@ def test_multiply():
     assert multiply(3, 4) == 12
     assert multiply(-2, 5) == -10
     assert multiply(0, 10) == 0
+    #assert multiply(2, 3, pow=True) == 8
 
 def test_divide():
     assert divide(10, 2) == 5
