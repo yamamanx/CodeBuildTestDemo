@@ -4,7 +4,7 @@ def add(a, b):
 def subtract(a, b):
     return a - b
 
-def multiply(a, b, pow=false):
+def multiply(a, b, pow=False):
     if pow:
         return a ** b
     else:
